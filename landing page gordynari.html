@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Gordynari Interior — inspirasi gorden dan vitrase untuk ruang yang terasa lebih nyaman. Temukan gayamu dan konsultasi lewat Instagram.">
+  <title>Gordynari Interior — Ruang Nyaman, Dimulai dari Jendela</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f5f0;
+      --white: #fffefa;
+      --ink: #292b24;
+      --muted: #73756d;
+      --olive: #65715a;
+      --olive-dark: #49543f;
+      --sand: #e8e2d6;
+      --line: #e8e5de;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.65 var(--sans); }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid var(--olive); outline-offset: 4px; }
+    .container { width: min(1160px, calc(100% - 64px)); margin-inline: auto; }
+
+    .top-note { padding: 8px 16px; background: var(--olive-dark); color: #fff; text-align: center; font-size: 11px; letter-spacing: .08em; }
+    .site-header { position: sticky; z-index: 5; top: 0; background: rgba(247, 245, 240, .94); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(41, 43, 36, .07); }
+    .nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; }
+    .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid var(--olive); border-radius: 50%; color: var(--olive-dark); font: 600 18px var(--serif); }
+    .brand-name { display: grid; line-height: 1.15; }
+    .brand-name strong { font-size: 12px; letter-spacing: .13em; }
+    .brand-name small { margin-top: 4px; color: var(--muted); font-size: 9px; letter-spacing: .2em; }
+    .nav-links { display: flex; align-items: center; gap: 34px; color: #54564e; font-size: 12px; }
+    .nav-links a:not(.nav-cta):hover { color: var(--olive-dark); }
+    .nav-cta, .button { min-height: 43px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 0 19px; border: 1px solid var(--olive); border-radius: 2px; color: var(--olive-dark); font-size: 12px; font-weight: 600; transition: background .2s ease, color .2s ease, transform .2s ease; }
+    .nav-cta:hover, .button:hover { transform: translateY(-2px); background: var(--olive-dark); color: white; }
+    .button-filled { background: var(--olive-dark); color: white; }
+    .button-filled:hover { background: #394333; }
+
+    .hero { display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 7%; padding: 57px 0 84px; }
+    .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--olive); font-size: 10px; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
+    .eyebrow::before { width: 26px; height: 1px; background: currentColor; content: ""; }
+    h1, h2, h3, p { margin-top: 0; }
+    .hero h1 { max-width: 520px; margin: 23px 0 18px; font: 500 clamp(43px, 5.3vw, 69px)/1.08 var(--serif); letter-spacing: -.04em; }
+    .hero h1 em { color: var(--olive); font-weight: 500; }
+    .hero-copy > p { max-width: 430px; margin-bottom: 26px; color: var(--muted); font-size: 14px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; }
+    .hero-caption { display: flex; align-items: center; gap: 10px; margin-top: 34px; color: var(--muted); font-size: 10px; letter-spacing: .04em; }
+    .caption-dot { width: 6px; height: 6px; border-radius: 50%; background: #a4a787; }
+    .hero-visual { position: relative; min-height: 510px; }
+    .hero-photo { position: absolute; inset: 0 7% 0 0; width: 93%; height: 100%; object-fit: cover; object-position: center; }
+    .photo-note { position: absolute; right: 0; bottom: 34px; width: 177px; padding: 19px 20px; background: var(--white); box-shadow: 0 12px 35px rgba(41, 43, 36, .09); }
+    .photo-note span { display: block; color: var(--olive); font-size: 9px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .photo-note strong { display: block; margin-top: 5px; font: 500 17px/1.35 var(--serif); }
+    .photo-index { position: absolute; top: 20px; right: 0; color: #fff; font-size: 10px; letter-spacing: .16em; writing-mode: vertical-rl; }
+
+    .trust-row { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 1px solid var(--line); }
+    .trust-item { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 22px 12px; color: #54564e; font-size: 11px; }
+    .trust-item + .trust-item { border-left: 1px solid var(--line); }
+    .trust-number { color: var(--olive); font: 500 23px var(--serif); }
+
+    .section { padding: 100px 0; }
+    .section-heading { max-width: 600px; margin-bottom: 35px; }
+    .section-heading .eyebrow { margin-bottom: 13px; }
+    .section-heading h2, .story-copy h2, .contact-copy h2 { margin-bottom: 12px; font: 500 clamp(33px, 4vw, 47px)/1.15 var(--serif); letter-spacing: -.025em; }
+    .section-heading p, .story-copy > p, .contact-copy > p { max-width: 510px; margin-bottom: 0; color: var(--muted); font-size: 13px; }
+    .collection-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .collection-card { min-width: 0; }
+    .collection-card[hidden] { display: none; }
+    .collection-image-wrap { position: relative; overflow: hidden; aspect-ratio: 4 / 4.7; background: var(--sand); }
+    .collection-image { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
+    .collection-card:hover .collection-image { transform: scale(1.035); }
+    .collection-index { position: absolute; top: 14px; left: 14px; padding: 5px 9px; background: rgba(255, 254, 250, .88); color: var(--olive-dark); font-size: 9px; letter-spacing: .1em; }
+    .catalog-filters { display: flex; flex-wrap: wrap; gap: 9px; margin: -10px 0 25px; }
+    .catalog-filter { min-height: 36px; padding: 0 15px; border: 1px solid #d8d6cc; border-radius: 20px; background: transparent; color: #55574f; font: 500 11px var(--sans); cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+    .catalog-filter:hover, .catalog-filter[aria-pressed="true"] { border-color: var(--olive-dark); background: var(--olive-dark); color: white; }
+    .catalog-filter:focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; }
+    .catalog-status { min-height: 1.5em; margin: 0 0 13px; color: var(--muted); font-size: 10px; }
+    .recommendation { display: grid; grid-template-columns: 1fr 1.15fr; gap: 18px 30px; align-items: center; margin: 0 0 25px; padding: 22px 24px; border: 1px solid var(--line); background: rgba(255, 254, 250, .72); }
+    .recommendation .eyebrow { margin-bottom: 5px; font-size: 9px; }
+    .recommendation h3 { margin: 0 0 4px; font: 500 20px var(--serif); }
+    .recommendation-intro > p { margin: 0; color: var(--muted); font-size: 11px; }
+    .recommendation-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .recommendation-option { min-height: 36px; padding: 0 12px; border: 1px solid #d8d6cc; border-radius: 20px; background: transparent; color: #55574f; font: 500 10px var(--sans); cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+    .recommendation-option:hover, .recommendation-option[aria-pressed="true"] { border-color: var(--olive); background: #e9ece5; color: var(--olive-dark); }
+    .recommendation-option:focus-visible, .recommendation-link:focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; }
+    .recommendation-result { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 15px; min-height: 24px; margin: 0; color: #55574f; font-size: 11px; }
+    .recommendation-link { padding: 0; border: 0; background: none; color: var(--olive-dark); font: 600 11px var(--sans); cursor: pointer; }
+    .recommendation-link[hidden] { display: none; }
+    .collection-meta { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding-top: 15px; }
+    .collection-meta h3 { margin: 0 0 4px; font: 500 19px var(--serif); }
+    .collection-meta p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
+    .collection-meta a { flex: 0 0 auto; color: var(--olive); font-size: 10px; font-weight: 600; }
+
+    .story { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 9%; padding: 74px 8%; background: #eeece4; }
+    .story-visual { position: relative; min-height: 390px; }
+    .story-visual img { position: absolute; inset: 0 10% 0 0; width: 90%; height: 100%; object-fit: cover; }
+    .story-stamp { position: absolute; right: 0; bottom: 22px; width: 112px; height: 112px; display: grid; place-items: center; padding: 16px; border-radius: 50%; background: var(--olive); color: white; text-align: center; font: 500 13px/1.3 var(--serif); transform: rotate(8deg); }
+    .story-copy .eyebrow { margin-bottom: 16px; }
+    .story-copy h2 { max-width: 440px; }
+    .story-copy > p { margin-bottom: 22px; }
+    .story-points { display: grid; gap: 11px; margin: 0 0 25px; padding: 0; list-style: none; color: #55574f; font-size: 12px; }
+    .story-points li::before { margin-right: 10px; color: var(--olive); content: "—"; }
+
+    .contact-section { padding: 92px 0; }
+    .contact-card { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 56px 7%; background: var(--olive-dark); color: white; }
+    .contact-card::after { position: absolute; top: -110px; right: 18%; width: 300px; height: 300px; border: 1px solid rgba(255, 255, 255, .13); border-radius: 50%; content: ""; }
+    .contact-copy { position: relative; z-index: 1; }
+    .contact-copy .eyebrow { margin-bottom: 14px; color: #d3d5c1; }
+    .contact-copy h2 { max-width: 540px; margin-bottom: 9px; }
+    .contact-copy > p { color: rgba(255, 255, 255, .72); }
+    .contact-card .button { position: relative; z-index: 1; flex: 0 0 auto; border-color: #e6e5d9; color: var(--olive-dark); background: #f7f5f0; }
+    .contact-card .button:hover { background: #e8e2d6; }
+
+    .site-footer { padding: 27px 0; border-top: 1px solid var(--line); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-inner p { margin: 0; color: var(--muted); font-size: 10px; }
+    .footer-social { color: var(--olive-dark); font-size: 11px; font-weight: 600; }
+
+    @media (max-width: 760px) {
+      .container { width: min(100% - 40px, 560px); }
+      .nav { min-height: 68px; }
+      .nav-links { gap: 0; }
+      .nav-links > a:not(.nav-cta) { display: none; }
+      .nav-cta { min-height: 39px; padding-inline: 12px; font-size: 10px; }
+      .brand-mark { width: 35px; height: 35px; }
+      .hero { grid-template-columns: 1fr; gap: 30px; padding: 54px 0 48px; }
+      .hero h1 { max-width: 470px; font-size: clamp(45px, 12vw, 65px); }
+      .hero-copy > p { font-size: 13px; }
+      .hero-visual { min-height: 390px; }
+      .hero-photo { right: 6%; width: 94%; }
+      .photo-note { bottom: 20px; width: 150px; padding: 15px; }
+      .photo-note strong { font-size: 15px; }
+      .trust-item { flex-direction: column; gap: 4px; padding: 16px 7px; text-align: center; font-size: 9px; }
+      .trust-number { font-size: 20px; }
+      .section { padding: 72px 0; }
+      .section-heading { margin-bottom: 24px; }
+      .collection-grid { grid-template-columns: 1fr 1fr; gap: 22px 13px; }
+      .collection-image-wrap { aspect-ratio: 4 / 4.8; }
+      .collection-meta { align-items: flex-start; flex-direction: column; gap: 2px; padding-top: 10px; }
+      .collection-meta h3 { font-size: 17px; }
+      .catalog-filters { gap: 7px; margin-top: 0; }
+      .catalog-filter { min-height: 34px; padding-inline: 12px; font-size: 10px; }
+      .recommendation { grid-template-columns: 1fr; gap: 14px; padding: 18px; }
+      .recommendation-result { align-items: flex-start; flex-direction: column; gap: 7px; }
+      .story { grid-template-columns: 1fr; gap: 35px; padding: 27px 22px 35px; }
+      .story-visual { min-height: 300px; }
+      .story-stamp { width: 96px; height: 96px; font-size: 12px; }
+      .contact-section { padding: 60px 0; }
+      .contact-card { align-items: flex-start; flex-direction: column; padding: 35px 25px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; gap: 7px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-note">GORDEN &amp; VITRASE UNTUK RUMAH YANG TERASA LEBIH NYAMAN</div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="Gordynari Interior, beranda">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span class="brand-name"><strong>GORDYNARI</strong><small>INTERIOR</small></span>
+      </a>
+      <div class="nav-links">
+        <a href="#koleksi">Koleksi</a>
+        <a href="#tentang">Tentang kami</a>
+        <a class="nav-cta" href="https://www.instagram.com/gordynari.interior/" target="_blank" rel="noopener noreferrer">Hubungi kami <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="beranda" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow">Sentuhan rumah yang lebih personal</div>
+        <h1 id="hero-title">Ruang nyaman, dimulai dari <em>jendela.</em></h1>
+        <p>Temukan perpaduan gorden dan vitrase yang pas untuk suasana rumah impianmu. Pilih inspirasi, lalu ceritakan kebutuhanmu kepada kami.</p>
+        <div class="hero-actions">
+          <a class="button button-filled" href="#koleksi">Jelajahi koleksi <span aria-hidden="true">→</span></a>
+          <a class="button" href="https://www.instagram.com/gordynari.interior/" target="_blank" rel="noopener noreferrer">Konsultasi via Instagram</a>
+        </div>
+        <div class="hero-caption"><span class="caption-dot" aria-hidden="true"></span> Inspirasi untuk ruang yang terasa seperti rumah</div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Interior ruang keluarga bernuansa hangat dengan jendela tinggi" fetchpriority="high">
+        <div class="photo-note"><span>Home, softly</span><strong>Temukan nuansa yang paling kamu suka.</strong></div>
+        <div class="photo-index" aria-hidden="true">GORDYNARI · 01</div>
+      </div>
+    </section>
+
+    <section class="trust-row container" aria-label="Pilihan layanan">
+      <div class="trust-item"><span class="trust-number">01</span><span>Inspirasi gorden</span></div>
+      <div class="trust-item"><span class="trust-number">02</span><span>Vitrase yang ringan</span></div>
+      <div class="trust-item"><span class="trust-number">03</span><span>Detail untuk ruangmu</span></div>
+    </section>
+
+    <section class="section container" id="koleksi" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div class="eyebrow">Katalog inspirasi</div>
+        <h2 id="collection-title">Pilih suasana untuk ruangmu.</h2>
+        <p>Jelajahi inspirasi gorden dan vitrase, lalu tanyakan detail pilihan yang sesuai dengan kebutuhan rumahmu.</p>
+      </div>
+      <div class="catalog-filters" role="group" aria-label="Filter katalog berdasarkan kategori">
+        <button class="catalog-filter" type="button" data-filter="all" aria-pressed="true">Semua</button>
+        <button class="catalog-filter" type="button" data-filter="gorden" aria-pressed="false">Gorden</button>
+        <button class="catalog-filter" type="button" data-filter="vitrase" aria-pressed="false">Vitrase</button>
+        <button class="catalog-filter" type="button" data-filter="kombinasi" aria-pressed="false">Kombinasi</button>
+      </div>
+      <p class="catalog-status" id="catalog-status" aria-live="polite">Menampilkan 3 inspirasi</p>
+      <div class="recommendation">
+        <div class="recommendation-intro">
+          <div class="eyebrow">Panduan memilih</div>
+          <h3>Prioritas ruangmu apa?</h3>
+          <p>Pilih kebutuhan yang paling dekat dengan keinginanmu.</p>
+        </div>
+        <div class="recommendation-options" role="group" aria-label="Pilih kebutuhan ruangan">
+          <button class="recommendation-option" type="button" data-need="light" aria-pressed="false">Cahaya terasa lembut</button>
+          <button class="recommendation-option" type="button" data-need="privacy" aria-pressed="false">Ingin lebih tertutup</button>
+          <button class="recommendation-option" type="button" data-need="layered" aria-pressed="false">Tampilan berlapis</button>
+        </div>
+        <p class="recommendation-result" id="recommendation-result" aria-live="polite">
+          <span id="recommendation-copy">Pilih salah satu kebutuhan untuk melihat rekomendasi inspirasi.</span>
+          <button class="recommendation-link" type="button" id="show-recommendation" hidden></button>
+        </p>
+      </div>
+      <div class="collection-grid">
+        <article class="collection-card" data-category="gorden">
+          <div class="collection-image-wrap">
+            <img class="collection-image" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Ruang keluarga dengan dekorasi alami dan warna netral" loading="lazy">
+            <span class="collection-index">GORDEN · 01</span>
+          </div>
+          <div class="collection-meta">
+            <div><h3>Gorden bernuansa natural</h3><p>Sentuhan warna lembut untuk suasana hangat dan nyaman.</p></div>
+            <a href="https://www.instagram.com/gordynari.interior/" target="_blank" rel="noopener noreferrer">Tanya detail ↗</a>
+          </div>
+        </article>
+        <article class="collection-card" data-category="vitrase">
+          <div class="collection-image-wrap">
+            <img class="collection-image" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Detail interior modern dengan tekstur kain dan warna lembut" loading="lazy">
+            <span class="collection-index">VITRASE · 02</span>
+          </div>
+          <div class="collection-meta">
+            <div><h3>Vitrase ringan</h3><p>Inspirasi tampilan jendela yang terang dan terasa airy.</p></div>
+            <a href="https://www.instagram.com/gordynari.interior/" target="_blank" rel="noopener noreferrer">Tanya detail ↗</a>
+          </div>
+        </article>
+        <article class="collection-card" data-category="kombinasi">
+          <div class="collection-image-wrap">
+            <img class="collection-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Ruang terang dengan jendela besar dan suasana minimalis" loading="lazy">
+            <span class="collection-index">KOMBINASI · 03</span>
+          </div>
+          <div class="collection-meta">
+            <div><h3>Gorden &amp; vitrase</h3><p>Padukan dua lapisan untuk tampilan jendela yang lebih berdimensi.</p></div>
+            <a href="https://www.instagram.com/gordynari.interior/" target="_blank" rel="noopener noreferrer">Tanya detail ↗</a>
+          </div>
+        </article>
+      </div>
+      <p class="catalog-status">Foto adalah inspirasi suasana. Tanyakan pilihan bahan, ukuran, harga, dan ketersediaan langsung melalui Instagram.</p>
+    </section>
+
+    <section class="story container" id="tentang" aria-labelledby="story-title">
+      <div class="story-visual">
+        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Sudut ruangan dengan cahaya lembut dan dekorasi sederhana" loading="lazy">
+        <div class="story-stamp">Ruang nyaman<br>versi kamu</div>
+      </div>
+      <div class="story-copy">
+        <div class="eyebrow">Tentang Gordynari</div>
+        <h2>Detail kecil, suasana yang berbeda.</h2>
+        <p>Setiap rumah punya cerita dan kebutuhan yang berbeda. Kami hadir untuk membantu kamu mencari inspirasi gorden dan vitrase yang terasa pas dengan ruangmu.</p>
+        <ul class="story-points">
+          <li>Pilih inspirasi yang sesuai gayamu</li>
+          <li>Tanyakan pilihan melalui Instagram</li>
+          <li>Diskusikan kebutuhan ruangmu bersama kami</li>
+        </ul>
+        <a class="button" href="https://www.instagram.com/gordynari.interior/" target="_blank" rel="noopener noreferrer">Kenali kami di Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="contact-section container" aria-labelledby="contact-title">
+      <div class="contact-card">
+        <div class="contact-copy">
+          <div class="eyebrow">Punya pertanyaan?</div>
+          <h2 id="contact-title">Yuk, ngobrol soal ruang impianmu.</h2>
+          <p>Kirim pesan lewat Instagram untuk bertanya atau mulai mencari inspirasi.</p>
+        </div>
+        <a class="button" href="https://www.instagram.com/gordynari.interior/" target="_blank" rel="noopener noreferrer">DM @gordynari.interior <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <a class="brand" href="#beranda" aria-label="Kembali ke atas">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span class="brand-name"><strong>GORDYNARI</strong><small>INTERIOR</small></span>
+      </a>
+      <p>© <span id="current-year">2026</span> Gordynari Interior. Dibuat dengan sepenuh hati.</p>
+      <a class="footer-social" href="https://www.instagram.com/gordynari.interior/" target="_blank" rel="noopener noreferrer">@gordynari.interior ↗</a>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("current-year").textContent = String(new Date().getFullYear());
+
+    const catalogFilters = document.querySelectorAll(".catalog-filter");
+    const catalogCards = document.querySelectorAll(".collection-card");
+    const catalogStatus = document.getElementById("catalog-status");
+    const recommendationOptions = document.querySelectorAll(".recommendation-option");
+    const recommendationCopy = document.getElementById("recommendation-copy");
+    const showRecommendation = document.getElementById("show-recommendation");
+    const recommendations = {
+      light: {
+        category: "vitrase",
+        message: "Vitrase bisa jadi inspirasi untuk tampilan jendela yang lebih ringan dan cahaya yang terasa lembut.",
+        label: "Lihat inspirasi vitrase →"
+      },
+      privacy: {
+        category: "gorden",
+        message: "Coba mulai dari inspirasi gorden. Pilihan bahan dan tingkat ketertutupan bisa dikonsultasikan lebih lanjut.",
+        label: "Lihat inspirasi gorden →"
+      },
+      layered: {
+        category: "kombinasi",
+        message: "Kombinasi gorden dan vitrase bisa jadi inspirasi untuk tampilan jendela yang berlapis.",
+        label: "Lihat inspirasi kombinasi →"
+      }
+    };
+
+    const filterCatalog = (category) => {
+      const activeFilter = [...catalogFilters].find((filter) => filter.dataset.filter === category);
+      if (!activeFilter) throw new Error(`Unknown catalog category: ${category}`);
+
+      let visibleCount = 0;
+      catalogFilters.forEach((button) => {
+        button.setAttribute("aria-pressed", String(button === activeFilter));
+      });
+
+      catalogCards.forEach((card) => {
+        const isVisible = category === "all" || card.dataset.category === category;
+        card.hidden = !isVisible;
+        if (isVisible) visibleCount += 1;
+      });
+
+      catalogStatus.textContent = `Menampilkan ${visibleCount} inspirasi`;
+    };
+
+    catalogFilters.forEach((filter) => {
+      filter.addEventListener("click", () => filterCatalog(filter.dataset.filter));
+    });
+
+    recommendationOptions.forEach((option) => {
+      option.addEventListener("click", () => {
+        const recommendation = recommendations[option.dataset.need];
+        if (!recommendation) throw new Error(`Unknown room need: ${option.dataset.need}`);
+
+        recommendationOptions.forEach((button) => {
+          button.setAttribute("aria-pressed", String(button === option));
+        });
+        recommendationCopy.textContent = recommendation.message;
+        showRecommendation.textContent = recommendation.label;
+        showRecommendation.dataset.category = recommendation.category;
+        showRecommendation.hidden = false;
+      });
+    });
+
+    showRecommendation.addEventListener("click", () => {
+      filterCatalog(showRecommendation.dataset.category);
+    });
+  </script>
+</body>
+</html>
